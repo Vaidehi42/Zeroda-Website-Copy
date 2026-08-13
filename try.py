@@ -17,7 +17,7 @@ elif totalbill>=500:
 elif totalbill>=200:
     discount=totalbill*0.05
 else:
-    discount=0            #no discount for bills less than 200 rupees
+    discount=0            
 totalbill1=totalbill-discount
 print(f"Receipt\n{a},your purchased items are:")
 for item, price in list:
